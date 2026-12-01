@@ -1,0 +1,44 @@
+*{box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+
+body ,head {
+    background-color: rgb(109, 190, 109)
+    ;
+}
+
+ body {
+  font-family: "Xmind", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 450;
+  font-style: normal;
+}
+
+
+h1,h2,h3 {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+img{ max-width: 100%;
+   height: auto;
+}
+
+main {
+    max-width: 2000px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: green;
+    padding: 1.25rem;}
